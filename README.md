@@ -1,10 +1,10 @@
 # E-commerce Data Engineering Pipeline - Hands-On Course
 
-Welcome to the comprehensive data engineering course! This project will take you through building a complete, production-ready data pipeline from scratch using modern tools and cloud services.
+This project is practice project in building a complete, production-ready data pipeline from scratch using modern tools and cloud services.
 
-## Course Overview
+## Project Overview
 
-This hands-on course teaches you to build an end-to-end data engineering pipeline that processes e-commerce data using industry-standard tools. You'll go from raw data to actionable insights while learning best practices used by data engineering teams worldwide.
+This peojct taught me to build an end-to-end data engineering pipeline that processes e-commerce data using industry-standard tools. I went from raw data to actionable insights while learning best practices used by data engineering teams worldwide.
 
 ### What You'll Build:
 1. **Data Pipeline**: Complete ETL process with synthetic e-commerce data
@@ -30,7 +30,7 @@ This hands-on course teaches you to build an end-to-end data engineering pipelin
 
 | Category | Technology | Purpose |
 |----------|------------|---------|
-| **Language** | Python 3.12 | Core development language |
+| **Language** | Python 3.13 | Core development language |
 | **Cloud Platform** | AWS S3 | Scalable data lake storage |
 | **Orchestration** | Prefect 3.x | Workflow management & monitoring |
 | **Data Processing** | Pandas, Polars | Data transformation & analysis |
@@ -41,8 +41,8 @@ This hands-on course teaches you to build an end-to-end data engineering pipelin
 ## Project Structure
 
 ```
-Hands-On-Project/
-├── 📄 .env                              # AWS credentials (create this!)
+E-commerce Data Engineering Pipeline/
+├── 📄 .env                              # AWS credentials 
 ├── 📊 data/                             # Sample datasets
 │   ├── raw/                             # Raw CSV files
 │   ├── customers.csv                    # Customer data
@@ -50,7 +50,7 @@ Hands-On-Project/
 │   ├── orders.csv                       # Order transactions
 │   ├── order_items.csv                  # Order line items
 │   └── reviews.csv                      # Customer reviews
-├── 🔧 data-pipeline/                    # Main pipeline code
+├── 🔧 data_pipeline/                    # Main pipeline code
 │   ├── 📄 requirements.txt              # Python dependencies
 │   ├── 🐳 docker-compose.yml            # Container orchestration
 │   ├── 📂 src/                          # Source code
@@ -69,13 +69,23 @@ Hands-On-Project/
 │   │       └── Dockerfile               # Container build instructions
 │   └── 📂 tests/                        # Test files
 │       └── test_aws_connection.py       # AWS connectivity tests
-└── 📚 CONTAINERIZATION_GUIDE.md         # Complete Docker guide
+├── 📂 images/
+│   ├── image.png
+│   ├── image-1.png
+│   ├── image-2.png
+│   ├── image-3.png
+│   └── image-4.png
+└── 📚 README.md                         # Complete guide
+└── 📄 prefect.yaml                      # prefect yaml file
 ```
+
+##### Note
+Please ignore the file ending with raw as they are just for writing the junk code for the practice purpose.
 
 ## Quick Start Guide
 
 ### Prerequisites Checklist
-- [ ] **Python 3.10+** installed (recommended: 3.12)
+- [ ] **Python 3.10+** installed (recommended: 3.13)
 - [ ] **AWS Account** with S3 access
 - [ ] **Docker Desktop** installed and running
 - [ ] **Git** for version control
@@ -85,7 +95,7 @@ Hands-On-Project/
 
 1. **Clone/Download the project**
    ```bash
-   cd "D:\Hands-On-Project"
+   cd "D:\E-commerce Data Engineering Pipeline"
    ```
 
 2. **Create virtual environment**
@@ -96,7 +106,7 @@ Hands-On-Project/
 
 3. **Install dependencies**
    ```bash
-   cd data-pipeline
+   cd data_pipeline
    pip install -r requirements.txt
    ```
 
@@ -162,20 +172,20 @@ Hands-On-Project/
 
 1. **Build and start containers**
    ```bash
-   cd "D:\Hands-On-Project"
-   docker-compose -f data-pipeline/docker-compose.yml up --build -d
+   cd "D:\E-commerce Data Engineering Pipeline"
+   docker-compose -f data_pipeline/docker-compose.yml up --build -d
    ```
 
 2. **Run containerized pipeline**
    ```bash
-   docker exec -it data-pipeline-data-pipeline-1 python data-pipeline/src/orchestration/prefect_flows.py
+   docker exec -it data_pipeline-data-pipeline-1 python data_pipeline/src/orchestration/prefect_flows.py
    ```
 
 3. **Access containerized Prefect UI**
    Open: http://localhost:4200
    ✅ Should show pipeline execution in containers
 
-## 📊 What You'll Learn
+## 📊 What I Learned
 
 ### Module 1: Data Pipeline Fundamentals
 - ✅ ETL vs ELT patterns
@@ -242,7 +252,7 @@ Your pipeline processes realistic e-commerce data:
 
 ## Project Completion
 
-By the end of this course, you'll have built:
+By the end of this course, I have built:
 
 ✅ **Production-ready data pipeline** processing real e-commerce data  
 ✅ **Cloud-based data lake** on AWS S3  
@@ -250,22 +260,30 @@ By the end of this course, you'll have built:
 ✅ **Containerized deployment** ready for any environment  
 ✅ **Comprehensive understanding** of modern data engineering  
 
-## Next Steps & Career Path
+## 📸 Project Output Screenshots
 
-After completing this project:
+### 🐳 Docker Container Execution
+![Docker Image](images/image.png)
 
-1. **Add to your portfolio** - Showcase on GitHub and LinkedIn
-2. **Extend functionality** - Add real-time streaming, machine learning
-3. **Learn advanced tools** - Apache Airflow, dbt, Snowflake
-4. **Apply for roles** - Data Engineer, Analytics Engineer, Platform Engineer
+---
 
-## Support & Resources
+### 🔄 Prefect Flow
+![Flow Image](images/image-1.png)
 
--  **Full Documentation**: See `CONTAINERIZATION_GUIDE.md`
--  **Issues**: Check troubleshooting section above
--  **Questions**: Review code comments and documentation
--  **Best Practices**: Follow the patterns in provided code
+---
 
+### ⚙️ Prefect Work Pool
+![Work Pool Image](images/image-2.png)
+
+---
+
+### 🚀 Deployment Configuration
+![Deployment Image](images/image-3.png)
+
+---
+
+### 📊 Flow Run Monitoring
+![Flow Run Image](images/image-4.png)
 ---
 
 **🎯 Ready to become a data engineer? Let's build something amazing!** 🚀

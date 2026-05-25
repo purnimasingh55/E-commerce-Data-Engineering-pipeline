@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 
 def test_aws_connection():
 
-    load_dotenv()
+    load_dotenv() # Load environment variables from .env file
 
     access_key = os.getenv("AWS_ACCESS_KEY_ID")
     secret_key = os.getenv("AWS_SECRET_ACCESS_KEY")
@@ -18,6 +18,7 @@ def test_aws_connection():
     try:
         # Create S3 Client
         s3 = boto3.client(
+            # define the service you want to connect to or use
             "s3",
             aws_access_key_id = access_key,
             aws_secret_access_key = secret_key,

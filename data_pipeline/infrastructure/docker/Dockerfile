@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 # Set working directory
 WORKDIR /app
@@ -10,14 +10,14 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 
 # Copy requirements first for better caching
-COPY data-pipeline/requirements.txt .
+COPY data_pipeline/requirements.txt .
 
 # Install Python dependencies
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy application code
-COPY data-pipeline/src/ ./src/
-COPY data-pipeline/config/ ./config/
+COPY data_pipeline/src/ ./src/
+COPY data_pipeline/config/ ./config/
 COPY .env .
 
 # Create necessary directories
